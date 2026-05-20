@@ -1,0 +1,83 @@
+:root {
+  --bs-body-color: #eee;
+  --bs-primary: #0d6efd;
+  --bs-link-hover-color: #0257d5;
+  --bs-heading-color: #000;
+  --bs-body-font-family: Poppins, sans-serif;
+  --white: #fff;
+}
+
+body {
+  background: #f7f7f7 !important;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  color: #333 !important;
+}
+
+ul li {
+  list-style: none;
+}
+.form-control::-moz-placeholder, .form-control{color: #333;}
+form {
+  width: 400px;
+  height: auto;
+  background: var(--white);
+}
+container h1 {
+  color: var(--white);
+}
+label a, .col-sm.text-2.text-end{
+  color: #0244a8 !important;
+}
+.social-icons {
+  margin: 0;
+  padding: 0;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  list-style: none;
+}
+.social-icons li {
+  margin: 0px 6px 4px;
+  padding: 0;
+  overflow: visible;
+}
+.social-icons li a {
+  display: block;
+  height: 38px;
+  line-height: 38px;
+  width: 38px;
+  font-size: 18px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-decoration: none;
+  -webkit-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+.social-icons.social-icons-circle li a {
+  border-radius: 50%;
+}
+
+.social-icons li.social-icons-twitter a {
+  background-color: #00acee;
+}
+
+.social-icons li.social-icons-facebook a {
+  background-color: #1874eb;
+}
+
+.social-icons li.social-icons-linkedin a {
+  background-color: #0e76a8;
+}
+
+.social-icons li.social-icons-google a {
+  background-color: #db4437;
+}
+
+.social-icons li.social-icons-instagram a {
+  background-color: #3f729b;
+}

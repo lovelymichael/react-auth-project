@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Lovely",
+      "email": "lovely@gmail.com",
+      "password": "123456"
+    },
+    {
+      "name": "lolovely",
+      "email": "lovely@tukworld.com",
+      "password": "123123456",
+      "id": "pWQSGodR-8U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
